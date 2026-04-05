@@ -1,0 +1,102 @@
+[
+  {
+    "drug_id": "aspirin",
+    "name": "Aspirin",
+    "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+    "drug_class": "NSAID",
+    "mechanism": "Irreversible COX-1 and COX-2 inhibitor; reduces prostaglandin and thromboxane synthesis",
+    "side_effects": ["Gastrointestinal bleeding", "Tinnitus", "Nausea", "Dyspepsia"],
+    "contraindications": ["Active peptic ulcer", "Hemophilia", "Severe renal impairment", "Children under 12"],
+    "dosage_range": "75-325 mg daily"
+  },
+  {
+    "drug_id": "ibuprofen",
+    "name": "Ibuprofen",
+    "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+    "drug_class": "NSAID",
+    "mechanism": "Reversible COX-1 and COX-2 inhibitor; reduces inflammation and pain mediators",
+    "side_effects": ["Dyspepsia", "Dizziness", "Nausea", "Fluid retention"],
+    "contraindications": ["Active GI bleeding", "Severe heart failure", "Third trimester pregnancy", "Severe hepatic impairment"],
+    "dosage_range": "200-800 mg three times daily"
+  },
+  {
+    "drug_id": "metformin",
+    "name": "Metformin",
+    "smiles": "CN(C)C(=N)NC(=N)N",
+    "drug_class": "Biguanide",
+    "mechanism": "Activates AMPK; reduces hepatic glucose production and intestinal glucose absorption",
+    "side_effects": ["Diarrhea", "Nausea", "Abdominal discomfort", "Metallic taste"],
+    "contraindications": ["Severe renal impairment (GFR <30)", "Metabolic acidosis", "Diabetic ketoacidosis", "Severe hepatic impairment"],
+    "dosage_range": "500-2000 mg daily"
+  },
+  {
+    "drug_id": "atorvastatin",
+    "name": "Atorvastatin",
+    "smiles": "CC(C)C1=C(C=C(C=C1)C(C)C)C(=O)NC(CC(C)C)C(=O)NC(C(=O)O)CC2=CC=C(C=C2)F",
+    "drug_class": "Statin",
+    "mechanism": "Competitive HMG-CoA reductase inhibitor; upregulates LDL receptors",
+    "side_effects": ["Myalgia", "Elevated liver enzymes", "Headache", "Insomnia"],
+    "contraindications": ["Active liver disease", "Pregnancy", "Breastfeeding", "Concomitant strong CYP3A4 inhibitors"],
+    "dosage_range": "10-80 mg daily"
+  },
+  {
+    "drug_id": "lisinopril",
+    "name": "Lisinopril",
+    "smiles": "C[C@H](CCCNC(=O)[C@H](CC1=CC=CC=C1)NC(=O)[C@H](CCCCN)NC(=O)O)N",
+    "drug_class": "ACE Inhibitor",
+    "mechanism": "Blocks angiotensin-converting enzyme; reduces angiotensin II and aldosterone",
+    "side_effects": ["Dry cough", "Hyperkalemia", "Dizziness", "Angioedema"],
+    "contraindications": ["History of angioedema", "Pregnancy", "Bilateral renal artery stenosis", "Concomitant aliskiren in diabetes"],
+    "dosage_range": "5-40 mg daily"
+  },
+  {
+    "drug_id": "warfarin",
+    "name": "Warfarin",
+    "smiles": "CC(=O)CC1=C(O2)C3=CC=CC=C3C(=CC2=O)C1=O",
+    "drug_class": "Anticoagulant",
+    "mechanism": "Vitamin K antagonist; inhibits VKORC1, reducing clotting factors II, VII, IX, X",
+    "side_effects": ["Bleeding", "Bruising", "Necrosis", "Hair loss"],
+    "contraindications": ["Active bleeding", "Pregnancy", "Severe hypertension", "Bacterial endocarditis"],
+    "dosage_range": "1-10 mg daily (INR-guided)"
+  },
+  {
+    "drug_id": "metoprolol",
+    "name": "Metoprolol",
+    "smiles": "CC(C)NCC(COC1=CC=C(C=C1)CCO)O",
+    "drug_class": "Beta Blocker",
+    "mechanism": "Selective beta-1 adrenergic receptor antagonist; reduces heart rate and contractility",
+    "side_effects": ["Fatigue", "Bradycardia", "Dizziness", "Cold extremities"],
+    "contraindications": ["Severe bradycardia", "Cardiogenic shock", "Severe asthma", "Sick sinus syndrome"],
+    "dosage_range": "25-200 mg daily"
+  },
+  {
+    "drug_id": "omeprazole",
+    "name": "Omeprazole",
+    "smiles": "CCCCC1=CN=C(C=C1C)S(=O)C2=NC3=C(O2)C=C(C=C3)OC",
+    "drug_class": "Proton Pump Inhibitor",
+    "mechanism": "Irreversibly blocks H+/K+-ATPase in gastric parietal cells; reduces acid secretion",
+    "side_effects": ["Headache", "Abdominal pain", "Diarrhea", "Hypomagnesemia"],
+    "contraindications": ["Hypersensitivity to benzimidazoles", "Concomitant rilpiviruse"],
+    "dosage_range": "10-40 mg daily"
+  },
+  {
+    "drug_id": "sertraline",
+    "name": "Sertraline",
+    "smiles": "ClC1=C(C=C(C=C1)[C@H]2C[C@H](C[C@H](C2)NC)Oc3ccccc3)Cl",
+    "drug_class": "SSRI",
+    "mechanism": "Selective serotonin reuptake inhibitor; increases synaptic serotonin",
+    "side_effects": ["Nausea", "Insomnia", "Diarrhea", "Sexual dysfunction"],
+    "contraindications": ["Concomitant MAOIs", "Concomitant pimozide", "Recent linezolid use"],
+    "dosage_range": "25-200 mg daily"
+  },
+  {
+    "drug_id": "amoxicillin",
+    "name": "Amoxicillin",
+    "smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)C(=O)O)C",
+    "drug_class": "Penicillin Antibiotic",
+    "mechanism": "Beta-lactam antibiotic; inhibits bacterial cell wall synthesis by binding PBPs",
+    "side_effects": ["Diarrhea", "Skin rash", "Nausea", "Vaginal candidiasis"],
+    "contraindications": ["Penicillin allergy", "History of amoxicillin-associated jaundice"],
+    "dosage_range": "250-500 mg three times daily"
+  }
+]
